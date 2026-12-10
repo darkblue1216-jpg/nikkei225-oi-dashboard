@@ -1,0 +1,121 @@
+report_date,session,contract,put_call,strike,rank,participant_code,participant_en,participant_jp,volume
+20261209,day,2612,Put,58375,1,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,4
+20261209,day,2612,Put,58375,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,4
+20261209,day,2612,Put,58500,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,181
+20261209,day,2612,Put,58500,2,12800,Morgan Stanley MUFG Securities,モルガンＭＵＦＧ証券,100
+20261209,day,2612,Put,58500,3,11788,Societe Generale Securities Japan,ソシエテＧ証券,33
+20261209,day,2612,Put,58500,4,11256,SBI SECURITIES,ＳＢＩ証券,10
+20261209,day,2612,Put,58500,4,12464,Hirota Securities,広田証券,10
+20261209,day,2612,Put,58500,6,12560,MATSUI SECURITIES,松井証券,7
+20261209,day,2612,Put,58500,7,11060,Mitsubishi UFJ eSmart Securities,三菱ＵＦＪｅスマート,3
+20261209,day,2612,Put,58500,7,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,3
+20261209,day,2612,Put,58500,9,11714,JPMorgan Securities Japan,ＪＰモルガン証券,2
+20261209,day,2612,Put,58500,10,11544,IwaiCosmo Securities,岩井コスモ証券,1
+20261209,day,2612,Put,58500,10,11840,THE TACHIBANA SECURITIES,立花証券,1
+20261209,day,2612,Put,58500,10,12057,Rakuten Securities,楽天証券,1
+20261209,day,2612,Put,58750,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,9
+20261209,day,2612,Put,58750,2,11256,SBI SECURITIES,ＳＢＩ証券,6
+20261209,day,2612,Put,58750,3,12057,Rakuten Securities,楽天証券,1
+20261209,day,2612,Put,59000,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,230
+20261209,day,2612,Put,59000,2,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,101
+20261209,day,2612,Put,59000,3,11256,SBI SECURITIES,ＳＢＩ証券,27
+20261209,day,2612,Put,59000,4,12792,BofA Securities Japan,ビーオブエー証券,25
+20261209,day,2612,Put,59000,5,12057,Rakuten Securities,楽天証券,13
+20261209,day,2612,Put,59000,6,12464,Hirota Securities,広田証券,10
+20261209,day,2612,Put,59000,7,11060,Mitsubishi UFJ eSmart Securities,三菱ＵＦＪｅスマート,7
+20261209,day,2612,Put,59000,7,12560,MATSUI SECURITIES,松井証券,7
+20261209,day,2612,Put,59000,9,11056,ANDO SECURITIES,安藤証券,4
+20261209,day,2612,Put,59000,9,11788,Societe Generale Securities Japan,ソシエテＧ証券,4
+20261209,day,2612,Put,59000,11,11714,JPMorgan Securities Japan,ＪＰモルガン証券,3
+20261209,day,2612,Put,59000,12,11544,IwaiCosmo Securities,岩井コスモ証券,2
+20261209,day,2612,Put,59000,13,12330,Monex,マネックス証券,1
+20261209,day,2612,Put,59250,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,128
+20261209,day,2612,Put,59250,2,12800,Morgan Stanley MUFG Securities,モルガンＭＵＦＧ証券,64
+20261209,day,2612,Put,59250,3,11788,Societe Generale Securities Japan,ソシエテＧ証券,12
+20261209,day,2612,Put,59250,4,11714,JPMorgan Securities Japan,ＪＰモルガン証券,8
+20261209,day,2612,Put,59250,5,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,4
+20261209,day,2612,Put,59375,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,8
+20261209,day,2612,Put,59375,2,11788,Societe Generale Securities Japan,ソシエテＧ証券,1
+20261209,day,2612,Put,59375,2,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,1
+20261209,day,2612,Put,59500,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,46
+20261209,day,2612,Put,59500,2,11256,SBI SECURITIES,ＳＢＩ証券,8
+20261209,day,2612,Put,59500,3,12057,Rakuten Securities,楽天証券,2
+20261209,day,2612,Put,59500,4,11788,Societe Generale Securities Japan,ソシエテＧ証券,1
+20261209,day,2612,Put,59500,4,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,1
+20261209,day,2612,Call,60250,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,28
+20261209,day,2612,Call,60250,2,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,7
+20261209,day,2612,Call,60250,3,11788,Societe Generale Securities Japan,ソシエテＧ証券,3
+20261209,day,2612,Call,60250,4,11256,SBI SECURITIES,ＳＢＩ証券,2
+20261209,day,2612,Call,60250,4,12560,MATSUI SECURITIES,松井証券,2
+20261209,day,2612,Call,60125,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,44
+20261209,day,2612,Call,60000,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,515
+20261209,day,2612,Call,60000,2,12400,The Nomura Securities,野村証券,205
+20261209,day,2612,Call,60000,3,11256,SBI SECURITIES,ＳＢＩ証券,41
+20261209,day,2612,Call,60000,4,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,35
+20261209,day,2612,Call,60000,5,12560,MATSUI SECURITIES,松井証券,33
+20261209,day,2612,Call,60000,6,11788,Societe Generale Securities Japan,ソシエテＧ証券,30
+20261209,day,2612,Call,60000,6,12000,Daiwa Securities,大和証券,30
+20261209,day,2612,Call,60000,8,12057,Rakuten Securities,楽天証券,26
+20261209,day,2612,Call,60000,9,11544,IwaiCosmo Securities,岩井コスモ証券,25
+20261209,day,2612,Call,60000,10,12328,SMBC Nikko Securities,ＳＭＢＣ日興証券,10
+20261209,day,2612,Call,60000,11,11056,ANDO SECURITIES,安藤証券,7
+20261209,day,2612,Call,60000,12,11060,Mitsubishi UFJ eSmart Securities,三菱ＵＦＪｅスマート,5
+20261209,day,2612,Call,60000,12,12800,Morgan Stanley MUFG Securities,モルガンＭＵＦＧ証券,5
+20261209,day,2612,Call,60000,14,12330,Monex,マネックス証券,4
+20261209,day,2612,Call,60000,15,12072,Tokai Tokyo Securities,東海東京証券,2
+20261209,day,2612,Call,60000,15,12288,PhillipCapital Japan,フィリップ・キャ証券,2
+20261209,day,2612,Call,60000,17,11696,Mizuho Securities,みずほ証券,1
+20261209,day,2612,Call,60000,17,11840,THE TACHIBANA SECURITIES,立花証券,1
+20261209,day,2612,Call,60000,17,12464,Hirota Securities,広田証券,1
+20261209,day,2612,Call,59625,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,2
+20261209,day,2612,Call,59500,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,117
+20261209,day,2612,Call,59500,2,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,17
+20261209,day,2612,Call,59500,3,11256,SBI SECURITIES,ＳＢＩ証券,11
+20261209,day,2612,Call,59500,4,11544,IwaiCosmo Securities,岩井コスモ証券,3
+20261209,day,2612,Call,59500,4,11788,Societe Generale Securities Japan,ソシエテＧ証券,3
+20261209,day,2612,Call,59500,4,12057,Rakuten Securities,楽天証券,3
+20261209,day,2612,Call,59500,4,12330,Monex,マネックス証券,3
+20261209,day,2612,Call,59500,4,12560,MATSUI SECURITIES,松井証券,3
+20261209,day,2612,Call,59250,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,5
+20261209,day,2612,Call,59250,2,11544,IwaiCosmo Securities,岩井コスモ証券,2
+20261209,day,2612,Call,59250,3,12560,MATSUI SECURITIES,松井証券,1
+20261209,night,2612,Put,58500,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,29
+20261209,night,2612,Put,58500,2,12330,Monex,マネックス証券,8
+20261209,night,2612,Put,58500,3,12560,MATSUI SECURITIES,松井証券,5
+20261209,night,2612,Put,58500,4,11788,Societe Generale Securities Japan,ソシエテＧ証券,4
+20261209,night,2612,Put,58500,5,11256,SBI SECURITIES,ＳＢＩ証券,3
+20261209,night,2612,Put,58500,5,11544,IwaiCosmo Securities,岩井コスモ証券,3
+20261209,night,2612,Put,58500,5,12057,Rakuten Securities,楽天証券,3
+20261209,night,2612,Put,58500,8,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,1
+20261209,night,2612,Put,59000,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,89
+20261209,night,2612,Put,59000,2,12057,Rakuten Securities,楽天証券,32
+20261209,night,2612,Put,59000,3,11256,SBI SECURITIES,ＳＢＩ証券,25
+20261209,night,2612,Put,59000,4,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,11
+20261209,night,2612,Put,59000,5,11544,IwaiCosmo Securities,岩井コスモ証券,9
+20261209,night,2612,Put,59000,5,12330,Monex,マネックス証券,9
+20261209,night,2612,Put,59000,7,11060,Mitsubishi UFJ eSmart Securities,三菱ＵＦＪｅスマート,6
+20261209,night,2612,Put,59000,8,11788,Societe Generale Securities Japan,ソシエテＧ証券,4
+20261209,night,2612,Put,59000,9,12560,MATSUI SECURITIES,松井証券,3
+20261209,night,2612,Put,59250,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,41
+20261209,night,2612,Put,59250,2,12800,Morgan Stanley MUFG Securities,モルガンＭＵＦＧ証券,35
+20261209,night,2612,Put,59250,3,11788,Societe Generale Securities Japan,ソシエテＧ証券,8
+20261209,night,2612,Put,59500,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,6
+20261209,night,2612,Put,59500,2,11544,IwaiCosmo Securities,岩井コスモ証券,2
+20261209,night,2612,Put,59500,3,11256,SBI SECURITIES,ＳＢＩ証券,1
+20261209,night,2612,Put,59500,3,12057,Rakuten Securities,楽天証券,1
+20261209,night,2612,Call,60250,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,4
+20261209,night,2612,Call,60000,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,50
+20261209,night,2612,Call,60000,2,12057,Rakuten Securities,楽天証券,15
+20261209,night,2612,Call,60000,3,11256,SBI SECURITIES,ＳＢＩ証券,10
+20261209,night,2612,Call,60000,4,11788,Societe Generale Securities Japan,ソシエテＧ証券,9
+20261209,night,2612,Call,60000,5,12560,MATSUI SECURITIES,松井証券,8
+20261209,night,2612,Call,60000,5,12792,BofA Securities Japan,ビーオブエー証券,8
+20261209,night,2612,Call,60000,7,11060,Mitsubishi UFJ eSmart Securities,三菱ＵＦＪｅスマート,7
+20261209,night,2612,Call,60000,8,11544,IwaiCosmo Securities,岩井コスモ証券,5
+20261209,night,2612,Call,60000,9,12288,PhillipCapital Japan,フィリップ・キャ証券,3
+20261209,night,2612,Call,60000,10,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,2
+20261209,night,2612,Call,60000,11,12072,Tokai Tokyo Securities,東海東京証券,1
+20261209,night,2612,Call,59500,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,12
+20261209,night,2612,Call,59500,2,11256,SBI SECURITIES,ＳＢＩ証券,2
+20261209,night,2612,Call,59500,3,12330,Monex,マネックス証券,1
+20261209,night,2612,Call,59500,3,12560,MATSUI SECURITIES,松井証券,1
