@@ -1,0 +1,87 @@
+report_date,session,contract,put_call,strike,rank,participant_code,participant_en,participant_jp,volume
+20261216,day,2701,Put,57000,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,54
+20261216,day,2701,Put,57000,2,11256,SBI SECURITIES,ＳＢＩ証券,14
+20261216,day,2701,Put,57000,3,12800,Morgan Stanley MUFG Securities,モルガンＭＵＦＧ証券,10
+20261216,day,2701,Put,57000,4,11560,Goldman Sachs Japan,ゴールドマン証券,7
+20261216,day,2701,Put,57000,5,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,4
+20261216,day,2701,Put,57000,6,11788,Societe Generale Securities Japan,ソシエテＧ証券,2
+20261216,day,2701,Put,57000,6,12057,Rakuten Securities,楽天証券,2
+20261216,day,2701,Put,57000,6,12400,The Nomura Securities,野村証券,2
+20261216,day,2701,Put,57000,6,12560,MATSUI SECURITIES,松井証券,2
+20261216,day,2701,Put,57000,10,11056,ANDO SECURITIES,安藤証券,1
+20261216,day,2701,Put,57250,1,11714,JPMorgan Securities Japan,ＪＰモルガン証券,15
+20261216,day,2701,Put,57250,2,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,14
+20261216,day,2701,Put,57250,3,11788,Societe Generale Securities Japan,ソシエテＧ証券,2
+20261216,day,2701,Put,57250,4,12800,Morgan Stanley MUFG Securities,モルガンＭＵＦＧ証券,1
+20261216,day,2701,Put,57500,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,44
+20261216,day,2701,Put,57500,2,12800,Morgan Stanley MUFG Securities,モルガンＭＵＦＧ証券,10
+20261216,day,2701,Put,57500,3,12400,The Nomura Securities,野村証券,5
+20261216,day,2701,Put,57500,4,11256,SBI SECURITIES,ＳＢＩ証券,2
+20261216,day,2701,Put,57500,4,11788,Societe Generale Securities Japan,ソシエテＧ証券,2
+20261216,day,2701,Put,57500,4,12057,Rakuten Securities,楽天証券,2
+20261216,day,2701,Put,57500,4,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,2
+20261216,day,2701,Put,57500,8,11544,IwaiCosmo Securities,岩井コスモ証券,1
+20261216,day,2701,Put,58000,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,92
+20261216,day,2701,Put,58000,2,11714,JPMorgan Securities Japan,ＪＰモルガン証券,38
+20261216,day,2701,Put,58000,3,12792,BofA Securities Japan,ビーオブエー証券,35
+20261216,day,2701,Put,58000,4,11256,SBI SECURITIES,ＳＢＩ証券,8
+20261216,day,2701,Put,58000,5,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,7
+20261216,day,2701,Put,58000,6,12288,PhillipCapital Japan,フィリップ・キャ証券,5
+20261216,day,2701,Put,58000,7,12176,Deutsche Securities,ドイツ証券,4
+20261216,day,2701,Put,58000,8,12400,The Nomura Securities,野村証券,3
+20261216,day,2701,Put,58000,9,11788,Societe Generale Securities Japan,ソシエテＧ証券,2
+20261216,day,2701,Put,58000,9,12057,Rakuten Securities,楽天証券,2
+20261216,day,2701,Call,59000,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,122
+20261216,day,2701,Call,59000,2,11714,JPMorgan Securities Japan,ＪＰモルガン証券,52
+20261216,day,2701,Call,59000,3,11256,SBI SECURITIES,ＳＢＩ証券,46
+20261216,day,2701,Call,59000,4,12560,MATSUI SECURITIES,松井証券,13
+20261216,day,2701,Call,59000,5,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,11
+20261216,day,2701,Call,59000,6,11056,ANDO SECURITIES,安藤証券,5
+20261216,day,2701,Call,59000,7,11788,Societe Generale Securities Japan,ソシエテＧ証券,4
+20261216,day,2701,Call,59000,7,12057,Rakuten Securities,楽天証券,4
+20261216,day,2701,Call,59000,9,11544,IwaiCosmo Securities,岩井コスモ証券,2
+20261216,day,2701,Call,59000,9,12330,Monex,マネックス証券,2
+20261216,day,2701,Call,59000,9,12400,The Nomura Securities,野村証券,2
+20261216,day,2701,Call,59000,9,12795,Interactive Brokers Securities Japan,インタラクティブ証券,2
+20261216,day,2701,Call,59000,13,11060,Mitsubishi UFJ eSmart Securities,三菱ＵＦＪｅスマート,1
+20261216,day,2701,Call,58625,1,11256,SBI SECURITIES,ＳＢＩ証券,2
+20261216,day,2701,Call,58625,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,2
+20261216,day,2701,Call,58500,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,18
+20261216,day,2701,Call,58500,2,11256,SBI SECURITIES,ＳＢＩ証券,4
+20261216,day,2701,Call,58500,3,12057,Rakuten Securities,楽天証券,3
+20261216,day,2701,Call,58500,4,12560,MATSUI SECURITIES,松井証券,1
+20261216,day,2701,Call,58375,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,2
+20261216,day,2701,Call,58375,1,12560,MATSUI SECURITIES,松井証券,2
+20261216,day,2701,Call,58000,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,46
+20261216,day,2701,Call,58000,2,11256,SBI SECURITIES,ＳＢＩ証券,22
+20261216,day,2701,Call,58000,3,12328,SMBC Nikko Securities,ＳＭＢＣ日興証券,10
+20261216,day,2701,Call,58000,4,12400,The Nomura Securities,野村証券,5
+20261216,day,2701,Call,58000,4,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,5
+20261216,day,2701,Call,58000,6,12072,Tokai Tokyo Securities,東海東京証券,4
+20261216,day,2701,Call,58000,7,12057,Rakuten Securities,楽天証券,3
+20261216,day,2701,Call,58000,7,12560,MATSUI SECURITIES,松井証券,3
+20261216,day,2701,Call,58000,9,11788,Societe Generale Securities Japan,ソシエテＧ証券,2
+20261216,day,2701,Call,58000,10,11544,IwaiCosmo Securities,岩井コスモ証券,1
+20261216,day,2701,Call,58000,10,12410,Barclays Securities Japan,バークレイズ証券,1
+20261216,night,2701,Put,57000,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,21
+20261216,night,2701,Put,57000,2,11256,SBI SECURITIES,ＳＢＩ証券,6
+20261216,night,2701,Put,57000,3,12330,Monex,マネックス証券,5
+20261216,night,2701,Put,57000,4,12057,Rakuten Securities,楽天証券,4
+20261216,night,2701,Put,57000,5,12400,The Nomura Securities,野村証券,2
+20261216,night,2701,Put,57000,6,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,1
+20261216,night,2701,Put,57000,6,12560,MATSUI SECURITIES,松井証券,1
+20261216,night,2701,Put,57250,1,12057,Rakuten Securities,楽天証券,1
+20261216,night,2701,Put,57250,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,1
+20261216,night,2701,Put,57500,1,12057,Rakuten Securities,楽天証券,2
+20261216,night,2701,Put,57500,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,2
+20261216,night,2701,Put,58000,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,39
+20261216,night,2701,Put,58000,2,12057,Rakuten Securities,楽天証券,22
+20261216,night,2701,Put,58000,3,11256,SBI SECURITIES,ＳＢＩ証券,5
+20261216,night,2701,Call,59000,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,9
+20261216,night,2701,Call,59000,2,11256,SBI SECURITIES,ＳＢＩ証券,7
+20261216,night,2701,Call,59000,3,12795,Interactive Brokers Securities Japan,インタラクティブ証券,3
+20261216,night,2701,Call,59000,4,12428,BNP Paribas Securities(Japan)Limited,ＢＮＰパリバ証券,1
+20261216,night,2701,Call,58500,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,6
+20261216,night,2701,Call,58500,2,12330,Monex,マネックス証券,4
+20261216,night,2701,Call,58500,3,11256,SBI SECURITIES,ＳＢＩ証券,2
+20261216,night,2701,Call,58000,1,12479,ABN AMRO Clearing Tokyo,ＡＢＮクリアリン証券,2
